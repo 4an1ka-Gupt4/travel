@@ -1,0 +1,408 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: rgba(11, 61, 145, 0.9);
+  color: white;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+/* HERO */
+.hero {
+  min-height: 90vh;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  background: #ff7a18;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.hero button:hover {
+  background: #ffb347;
+}
+
+/* DESTINATIONS */
+.collections {
+  padding: 50px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card button {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* GALLERY */
+.gallery {
+  padding: 50px;
+  text-align: center;
+}
+
+.gallery img {
+  width: 300px;
+  border-radius: 10px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+/* CONTACT */
+.contact {
+  padding: 50px;
+  text-align: center;
+}
+
+.contact input {
+  padding: 10px;
+  width: 250px;
+  margin-right: 10px;
+}
+
+.contact button {
+  padding: 10px 20px;
+  background: #0b3d91;
+  color: white;
+  border: none;
+}
+
+/* FOOTER */
+.footer {
+  background: #0b3d91;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+.collections {
+  padding: 50px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.travel-card {
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.travel-card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* BADGES */
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  padding: 5px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* TITLE ON IMAGE */
+.card-title {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+}
+
+/* CONTENT */
+.card-content {
+  padding: 15px;
+}
+
+.desc {
+  font-size: 14px;
+  color: gray;
+}
+
+/* TAGS */
+.tags span {
+  background: #eef2f7;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* BOTTOM */
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.price {
+  color: #0b3d91;
+  font-weight: bold;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #0b3d91;
+  color: white;
+}
+
+/* FIX LINKS */
+.nav-links {
+  display: flex;
+  gap: 30px;   /* THIS FIXES SPACING */
+  list-style: none;
+}
+.footer {
+  background: linear-gradient(135deg, #0b3d91, #1e90ff);
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* THIS FIXES YOUR PROBLEM */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;   /* 👈 spacing between links */
+  margin: 20px 0;
+}
+
+/* links style */
+.footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  color: #ffd700;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover {
+  color: #ffd700;
+}
+/* ABOUT PAGE */
+.about-hero {
+  height: 50vh;
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-hero h1 {
+  font-size: 50px;
+}
+
+.about-content {
+  padding: 50px;
+  text-align: center;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.about-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.about-box:hover {
+  transform: translateY(-10px);
+}
+.gallery-page {
+  padding: 50px;
+  text-align: center;
+}
+
+.gallery-page h1 {
+  margin-bottom: 30px;
+}
+
+/* GRID LAYOUT */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.gallery-card {
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.gallery-card img {
+  width: 100%;
+  height: 180px;   
+  object-fit: cover;
+}
+
+/* HOVER EFFECT */
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+/* FULL PAGE CENTER */
+.booking-container {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* CARD */
+.booking-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* INPUTS */
+.booking-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.booking-card button {
+  width: 100%;
+  padding: 10px;
+  background: orange;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.booking-card button:hover {
+  background: darkorange;
+}
